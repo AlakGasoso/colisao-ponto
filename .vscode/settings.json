@@ -1,0 +1,15 @@
+{
+  "files.exclude": {
+    ".devlife-cache": true
+  },
+  "python.testing.pytestArgs": [
+    "."
+  ],
+  "python.testing.unittestEnabled": false,
+  "python.testing.nosetestsEnabled": false,
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestPath": "pytest",
+  "python.terminal.executeInFileDir": true,
+  "python.envFile": "${workspaceFolder}/.env",
+  "testing.automaticallyOpenPeekView": "never"
+}
